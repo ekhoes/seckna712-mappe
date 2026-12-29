@@ -4,9 +4,13 @@ on:
   workflow_dispatch:
     inputs:
       regioni:
-        description: 'Regioni separate da virgola, oppure: tutte. "Italia" è la mappa leggera di base'
-        default: 'Italia, Lazio, Toscana, Abruzzo'
+        description: 'Regioni separate da virgola, oppure: centro, nord, sud, isole, tutte. "Italia" è la mappa leggera'
+        default: 'centro'
         required: true
+      rifai:
+        description: 'Rifà anche le regioni già pubblicate'
+        type: boolean
+        default: false
 permissions:
   contents: read
 concurrency:
@@ -19,11 +23,14 @@ jobs:
       lavori: ${{ steps.q.outputs.lavori }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - run: pip install -q -r generatore/requirements.txt
       - id: q
         env:
           REGIONI: ${{ inputs.regioni }}
-        run: cd generatore && python quali.py "$REGIONI" >> "$GITHUB_OUTPUT"
+          RIFAI: ${{ inputs.rifai && 'rifai' || '' }}
+        run: cd generatore && python quali.py "$REGIONI" "$RIFAI" >> "$GITHUB_OUTPUT"
   costruisci:
     needs: quali
     name: ${{ matrix.l.regione }} ${{ matrix.l.parte }} di ${{ matrix.l.parti }}

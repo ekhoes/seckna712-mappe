@@ -17,4 +17,4 @@ Solo per il simulatore: non usare per la navigazione vera.
 
 ## Come si costruiscono
 
-Pagina [Actions](../../actions/workflows/mappe.yml), pulsante **Run workflow**, scrivere le regioni e confermare. GitHub scarica le fonti, costruisce i file, li pubblica nelle Releases e aggiorna `elenco.txt`, che è l'elenco letto dal gioco. Il programma è nella cartella `generatore`.
+Pagina [Actions](../../actions/workflows/mappe.yml), pulsante **Run workflow**, scrivere le regioni (oppure `centro`, `nord`, `sud`, `isole`, `tutte`) e confermare. Quelle già pubblicate si saltano. GitHub scarica le fonti, costruisce i file, li pubblica nelle Releases e aggiorna `elenco.txt`, che è l'elenco letto dal gioco. Il programma è nella cartella `generatore`.
