@@ -53,7 +53,7 @@ jobs:
           name: ${{ matrix.l.regione }}--${{ matrix.l.parte }}
           path: l/uscita/
           compression-level: 0
-          retention-days: 3
+          retention-days: 1
           overwrite: true
   pubblica:
     needs: [quali, costruisci]
@@ -61,6 +61,7 @@ jobs:
     runs-on: ubuntu-latest
     permissions:
       contents: write
+      actions: write
     strategy:
       fail-fast: false
       max-parallel: 1
@@ -90,3 +91,6 @@ jobs:
           python generatore/elenco.py "$S"
           git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add elenco.txt && (git diff --cached --quiet || git commit -m "Elenco: $REGIONE versione $V") && git push
+      - name: Toglie i pezzi di passaggio
+        run: |
+          for i in $(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/artifacts?per_page=100" --paginate --jq '.artifacts[]|[.id,.name]|@tsv' | awk -F'\t' -v r="$REGIONE--" 'index($2,r)==1{print $1}'); do gh api -X DELETE "repos/$GITHUB_REPOSITORY/actions/artifacts/$i"; done
