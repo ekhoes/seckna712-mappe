@@ -1,3 +1,12 @@
 SECKNA-MAPPE 1
 regione|Italia|2|base
 file|Italia.mappa|934291351|cb197546a949c99671fbdcec2a4c0d5ad90916ead1e13d99dc229a6fb1c7c091|https://github.com/ekhoes/seckna712-mappe/releases/download/Italia-2/Italia.mappa
+regione|Lazio|2|dettaglio
+file|Lazio-1.mappa|627961439|8c50621f3235d4c26c3f4796c31721b7ed4a7024e69c3556efc1efdf7a693e25|https://github.com/ekhoes/seckna712-mappe/releases/download/Lazio-2/Lazio-1.mappa
+file|Lazio-2.mappa|560370054|f9b4f3ceb845a5f5a07ae4ca0cf93fbe09f852559b5008a1fc0d190a586dee0c|https://github.com/ekhoes/seckna712-mappe/releases/download/Lazio-2/Lazio-2.mappa
+file|Lazio-3.mappa|871702845|c24c983e9ecafe78716190cf52f64ee4b99839eb89739088394c3d5f5d1963a8|https://github.com/ekhoes/seckna712-mappe/releases/download/Lazio-2/Lazio-3.mappa
+file|Lazio-4.mappa|841644303|f52081d4d63284eace09d15d5150c788f9fc2d03070cea795e8e62752d5404b5|https://github.com/ekhoes/seckna712-mappe/releases/download/Lazio-2/Lazio-4.mappa
+file|Lazio-5.mappa|716185882|5a2ba9c31c7d1920a96359e75972f4aeb0205ce02f54bfaa2928a7fd3736d4af|https://github.com/ekhoes/seckna712-mappe/releases/download/Lazio-2/Lazio-5.mappa
+file|Lazio-6.mappa|808625423|5deadadcc3b295a1dc4c537343f1bf80f1ec2922717933053fb2a087bd09c162|https://github.com/ekhoes/seckna712-mappe/releases/download/Lazio-2/Lazio-6.mappa
+file|Lazio-7.mappa|744605663|0716838eeacea7b56ac5fd9c885734b3b3b6bc55bd720464f55cc24811df310e|https://github.com/ekhoes/seckna712-mappe/releases/download/Lazio-2/Lazio-7.mappa
+file|Lazio-edifici.mappa|293464186|ffb1bb4188589e809f1fe561028bd37e82d09a4e88b61b8f230d3640afadcb3c|https://github.com/ekhoes/seckna712-mappe/releases/download/Lazio-2/Lazio-edifici.mappa
