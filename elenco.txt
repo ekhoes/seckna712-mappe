@@ -1,6 +1,12 @@
 SECKNA-MAPPE 1
 regione|Italia|2|base
 file|Italia.mappa|934291351|cb197546a949c99671fbdcec2a4c0d5ad90916ead1e13d99dc229a6fb1c7c091|https://github.com/ekhoes/seckna712-mappe/releases/download/Italia-2/Italia.mappa
+regione|Abruzzo|2|dettaglio
+file|Abruzzo-1.mappa|930264517|476f6cc1261c9c9b7befaa406a16a7c4e0d745c9f4fc3be2781e5a45b24cb18c|https://github.com/ekhoes/seckna712-mappe/releases/download/Abruzzo-2/Abruzzo-1.mappa
+file|Abruzzo-2.mappa|552397806|f1f8dc3aa0fe7f026e9d45874df5d6a2d545ea1f36943b2214d239af1b4920d9|https://github.com/ekhoes/seckna712-mappe/releases/download/Abruzzo-2/Abruzzo-2.mappa
+file|Abruzzo-3.mappa|690185312|87aa4a1762abc7acb189df9e6bde833cca63b0bf21172955a4f3dd085527b347|https://github.com/ekhoes/seckna712-mappe/releases/download/Abruzzo-2/Abruzzo-3.mappa
+file|Abruzzo-4.mappa|614791257|b5471d292b893f0307e249524d96038471ba37947c161906faf1fb4dcde21e1d|https://github.com/ekhoes/seckna712-mappe/releases/download/Abruzzo-2/Abruzzo-4.mappa
+file|Abruzzo-edifici.mappa|105397037|dacd418d1eb5260ce65e49cefd3457c755f8e8210daf1fe80ef33a0dfc13c736|https://github.com/ekhoes/seckna712-mappe/releases/download/Abruzzo-2/Abruzzo-edifici.mappa
 regione|Lazio|2|dettaglio
 file|Lazio-1.mappa|627961439|8c50621f3235d4c26c3f4796c31721b7ed4a7024e69c3556efc1efdf7a693e25|https://github.com/ekhoes/seckna712-mappe/releases/download/Lazio-2/Lazio-1.mappa
 file|Lazio-2.mappa|560370054|f9b4f3ceb845a5f5a07ae4ca0cf93fbe09f852559b5008a1fc0d190a586dee0c|https://github.com/ekhoes/seckna712-mappe/releases/download/Lazio-2/Lazio-2.mappa
