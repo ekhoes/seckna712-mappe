@@ -1,0 +1,33 @@
+# Prova: i server di GitHub raggiungono le fonti? Non pubblica niente.
+name: Prova delle fonti
+on:
+  push:
+    paths: ['.github/workflows/prova.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  prova:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - run: |
+          nproc; free -g | head -2; df -h / /mnt | cat
+          pip install -q requests
+          curl -sS -m 60 -o /dev/null -w 'tinitaly %{http_code} %{size_download} %{speed_download}\n' https://tinitaly.pi.ingv.it/data_1.1/w47575_s10/w47575_s10.zip
+          cat > p.py <<'P'
+          import requests,time,threading,concurrent.futures as cf
+          L=threading.local()
+          def g(t):
+              if not hasattr(L,'s'): L.s=requests.Session()
+              try:
+                  r=L.s.get(f"https://geoportale.agea.gov.it/image/rest/services/AgEA/Ortofoto_AgEA_2022/ImageServer/tile/17/{t[1]}/{t[0]}",timeout=40); return r.status_code,len(r.content)
+              except Exception as e: return type(e).__name__,0
+          for n in (12,24):
+              T=[(69632+i+n,47844+j) for i in range(50) for j in range(40)]; t=time.time()
+              with cf.ThreadPoolExecutor(n) as ex: R=list(ex.map(g,T))
+              c={}
+              for a,_ in R: c[a]=c.get(a,0)+1
+              print(n,'fili',c,sum(b for _,b in R),round(len(R)/(time.time()-t)),'al secondo')
+          P
+          python p.py
