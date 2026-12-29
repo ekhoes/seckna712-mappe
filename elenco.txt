@@ -1,0 +1,3 @@
+SECKNA-MAPPE 1
+regione|Italia|2|base
+file|Italia.mappa|934291351|cb197546a949c99671fbdcec2a4c0d5ad90916ead1e13d99dc229a6fb1c7c091|https://github.com/ekhoes/seckna712-mappe/releases/download/Italia-2/Italia.mappa
