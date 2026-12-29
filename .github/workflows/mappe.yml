@@ -29,6 +29,9 @@ jobs:
     name: ${{ matrix.l.regione }} ${{ matrix.l.parte }} di ${{ matrix.l.parti }}
     runs-on: ubuntu-latest
     timeout-minutes: 120
+    permissions:
+      contents: read
+      actions: read
     strategy:
       fail-fast: false
       max-parallel: 3
@@ -36,11 +39,30 @@ jobs:
         l: ${{ fromJSON(needs.quali.outputs.lavori) }}
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      # se una costruzione precedente si e' fermata a meta', i pezzi gia' fatti si riusano
+      - name: Cerca il pezzo gia' fatto
+        id: c
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PEZZO: ${{ matrix.l.regione }}--${{ matrix.l.parte }}
+        run: |
+          R=$(gh api -X GET "repos/$GITHUB_REPOSITORY/actions/artifacts" -f name="$PEZZO" -f per_page=100 --jq '[.artifacts[]|select(.expired|not)]|sort_by(.created_at)|last|.workflow_run.id // empty')
+          echo "da=$R" >> "$GITHUB_OUTPUT"; echo "costruzione: ${R:-nessuna}"
+      - if: steps.c.outputs.da != ''
+        uses: actions/download-artifact@v4
+        with:
+          name: ${{ matrix.l.regione }}--${{ matrix.l.parte }}
+          run-id: ${{ steps.c.outputs.da }}
+          github-token: ${{ github.token }}
+          path: l/uscita
+      - if: steps.c.outputs.da == ''
+        uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - run: pip install -q -r generatore/requirements.txt
+      - if: steps.c.outputs.da == ''
+        run: pip install -q -r generatore/requirements.txt
       - name: Costruisce
+        if: steps.c.outputs.da == ''
         env:
           REGIONE: ${{ matrix.l.regione }}
           PARTE: ${{ matrix.l.parte }}
@@ -57,6 +79,7 @@ jobs:
           overwrite: true
   pubblica:
     needs: [quali, costruisci]
+    if: ${{ !cancelled() && needs.quali.result == 'success' }}   # se manca un pezzo si pubblicano le altre regioni
     name: Pubblica ${{ matrix.r }}
     runs-on: ubuntu-latest
     permissions:
@@ -93,4 +116,4 @@ jobs:
           git add elenco.txt && (git diff --cached --quiet || git commit -m "Elenco: $REGIONE versione $V") && git push
       - name: Toglie i pezzi di passaggio
         run: |
-          for i in $(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/artifacts?per_page=100" --paginate --jq '.artifacts[]|[.id,.name]|@tsv' | awk -F'\t' -v r="$REGIONE--" 'index($2,r)==1{print $1}'); do gh api -X DELETE "repos/$GITHUB_REPOSITORY/actions/artifacts/$i"; done
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts?per_page=100" --paginate --jq '.artifacts[]|[.id,.name]|@tsv' | awk -F'\t' -v r="$REGIONE--" 'index($2,r)==1{print $1}' | while read i; do gh api -X DELETE "repos/$GITHUB_REPOSITORY/actions/artifacts/$i"; done

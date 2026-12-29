@@ -19,7 +19,7 @@ def fuori(a):
                 except rasterio.errors.RasterioIOError as e:
                     if '404' in str(e) or 'does not exist' in str(e) or 'not recognized' in str(e): break
                     time.sleep(2)
-    neve=False; vuo=o[...,0]==0                           # buchi sui ghiacciai (nuvole perenni): li riempie la neve attorno
+    neve=np.False_; vuo=o[...,0]==0                           # buchi sui ghiacciai (nuvole perenni): li riempie la neve attorno
     if not vuo.all() and b[1]>43:             # non sulle coste africane, chiare come la neve
         from scipy.ndimage import gaussian_filter as gf
         w=gf((~vuo).astype('f4'),40,truncate=5)+1e-6; m=np.stack([gf(o[...,k],40,truncate=5)/w for k in range(4)],-1); neve=(m[...,0]>2300)&(w>1e-4); n=vuo&neve; o[n]=np.maximum(m[n],[6000,6200,6400,5000])
