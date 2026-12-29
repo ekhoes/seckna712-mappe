@@ -19,11 +19,11 @@ def fuori(a):
                 except rasterio.errors.RasterioIOError as e:
                     if '404' in str(e) or 'does not exist' in str(e) or 'not recognized' in str(e): break
                     time.sleep(2)
-    vuo=o[...,0]==0                           # buchi sui ghiacciai (nuvole perenni): li riempie la neve attorno
-    if vuo.any() and not vuo.all():
+    neve=False; vuo=o[...,0]==0                           # buchi sui ghiacciai (nuvole perenni): li riempie la neve attorno
+    if not vuo.all() and b[1]>43:             # non sulle coste africane, chiare come la neve
         from scipy.ndimage import gaussian_filter as gf
-        w=gf((~vuo).astype('f4'),40,truncate=5)+1e-6; m=np.stack([gf(o[...,k],40,truncate=5)/w for k in range(4)],-1); n=vuo&(m[...,0]>2300)&(w>1e-4); o[n]=np.maximum(m[n],[6000,6200,6400,5000])
-    ac=(o[...,1]-o[...,3])/np.maximum(o[...,1]+o[...,3],1)>.1; ac&=o[...,3]<1500  # la neve non e' acqua
+        w=gf((~vuo).astype('f4'),40,truncate=5)+1e-6; m=np.stack([gf(o[...,k],40,truncate=5)/w for k in range(4)],-1); neve=(m[...,0]>2300)&(w>1e-4); n=vuo&neve; o[n]=np.maximum(m[n],[6000,6200,6400,5000])
+    ac=(o[...,1]-o[...,3])/np.maximum(o[...,1]+o[...,3],1)>.1; ac&=(o[...,3]<1500)&~neve  # la neve in ombra non e' acqua
     v=(o[...,0]>0)&~ac
     f=np.clip(o[...,:3]/1e4,0,1); f=np.clip(f*[1.0,1.0,1.12]*3.1,0,1)**(1/1.9)*235; r=np.tile(foto.MARE,(2048,2048,1)).astype('f4'); r[v]=f[v]
     # l'acqua dolce resta scura, il mare ha il suo colore
