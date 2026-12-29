@@ -1,0 +1,92 @@
+# Costruisce le mappe e le pubblica nelle Releases. Parte solo a mano: Actions > Costruisci e pubblica le mappe > Run workflow
+name: Costruisci e pubblica le mappe
+on:
+  workflow_dispatch:
+    inputs:
+      regioni:
+        description: 'Regioni separate da virgola, oppure: tutte. "Italia" è la mappa leggera di base'
+        default: 'Italia, Lazio, Toscana, Abruzzo'
+        required: true
+permissions:
+  contents: read
+concurrency:
+  group: mappe
+jobs:
+  quali:
+    runs-on: ubuntu-latest
+    outputs:
+      regioni: ${{ steps.q.outputs.regioni }}
+      lavori: ${{ steps.q.outputs.lavori }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q -r generatore/requirements.txt
+      - id: q
+        env:
+          REGIONI: ${{ inputs.regioni }}
+        run: cd generatore && python quali.py "$REGIONI" >> "$GITHUB_OUTPUT"
+  costruisci:
+    needs: quali
+    name: ${{ matrix.l.regione }} ${{ matrix.l.parte }} di ${{ matrix.l.parti }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      max-parallel: 3
+      matrix:
+        l: ${{ fromJSON(needs.quali.outputs.lavori) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -q -r generatore/requirements.txt
+      - name: Costruisce
+        env:
+          REGIONE: ${{ matrix.l.regione }}
+          PARTE: ${{ matrix.l.parte }}
+          PYTHONUNBUFFERED: '1'
+        run: |
+          mkdir -p l && cd l
+          if [ "$REGIONE" = Italia ]; then python ../generatore/base.py; else python ../generatore/costruisci.py "$REGIONE" "$PARTE"; fi
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ${{ matrix.l.regione }}--${{ matrix.l.parte }}
+          path: l/uscita/
+          compression-level: 0
+          retention-days: 3
+          overwrite: true
+  pubblica:
+    needs: [quali, costruisci]
+    name: Pubblica ${{ matrix.r }}
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    strategy:
+      fail-fast: false
+      max-parallel: 1
+      matrix:
+        r: ${{ fromJSON(needs.quali.outputs.regioni) }}
+    env:
+      REGIONE: ${{ matrix.r }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -q -r generatore/requirements.txt
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: ${{ matrix.r }}--*
+          path: pezzi
+      - run: python generatore/unisci.py "$REGIONE" pezzi
+      - name: Pubblica
+        run: |
+          S=$(ls pronti/*.txt); N=$(basename "$S" .txt); V=$(sed -n 's/^regione|[^|]*|\([0-9]*\)|.*/\1/p' "$S"); T="$N-$V"
+          gh release view "$T" >/dev/null 2>&1 || gh release create "$T" --title "$REGIONE, versione $V" --notes "Mappa di $REGIONE per Seckna 712. Fonti e licenze nel README."
+          gh release upload "$T" pronti/*.mappa --clobber
+          python generatore/elenco.py "$S"
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add elenco.txt && (git diff --cached --quiet || git commit -m "Elenco: $REGIONE versione $V") && git push

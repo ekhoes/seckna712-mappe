@@ -1,0 +1,10 @@
+requests
+numpy
+scipy
+shapely
+pyproj
+rasterio
+pymartini
+pillow
+pyarrow
+mapbox-earcut
