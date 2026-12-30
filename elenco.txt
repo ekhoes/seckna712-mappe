@@ -16,6 +16,12 @@ file|Campania-4.mappa|308514014|8926b58ba347a264bc6aceede91480abab0c75c8734143c4
 file|Campania-5.mappa|417530940|085e5ae262627589dc69f1aaec08a67721d9facc9aea0754c05c1672c2981b1b|https://github.com/ekhoes/seckna712-mappe/releases/download/Campania-3/Campania-5.mappa
 file|Campania-6.mappa|231377390|f605f7648a98ca8dee813a66811ae293baa88282b28ba15604a798d4783b9297|https://github.com/ekhoes/seckna712-mappe/releases/download/Campania-3/Campania-6.mappa
 file|Campania-edifici.mappa|272357832|b0d75aa4e34e684e27996e8fd50c498c30b534b2614246ec336fa856aeb5a92b|https://github.com/ekhoes/seckna712-mappe/releases/download/Campania-3/Campania-edifici.mappa
+regione|Friuli-Venezia Giulia|2|dettaglio
+file|Friuli-VeneziaGiulia-1.mappa|929767079|d8b96643fbc72eb3f0dadd2c9829105810ad8755bbdcbcc53a455f4e5c866eb0|https://github.com/ekhoes/seckna712-mappe/releases/download/Friuli-VeneziaGiulia-2/Friuli-VeneziaGiulia-1.mappa
+file|Friuli-VeneziaGiulia-2.mappa|710118177|f43c21c87f536b66f9917be1a7e8fe609ccee28215b56dd38c0fa32a70676ef6|https://github.com/ekhoes/seckna712-mappe/releases/download/Friuli-VeneziaGiulia-2/Friuli-VeneziaGiulia-2.mappa
+file|Friuli-VeneziaGiulia-3.mappa|457267546|865e8ce3f736701be8e73f322b651b87c4865764b310ba342d657ce5e13b14d4|https://github.com/ekhoes/seckna712-mappe/releases/download/Friuli-VeneziaGiulia-2/Friuli-VeneziaGiulia-3.mappa
+file|Friuli-VeneziaGiulia-4.mappa|803099139|25cb7966f654fedd690731ad8ffa87d044c270feebb7b01c506f9142749b0767|https://github.com/ekhoes/seckna712-mappe/releases/download/Friuli-VeneziaGiulia-2/Friuli-VeneziaGiulia-4.mappa
+file|Friuli-VeneziaGiulia-edifici.mappa|137408299|ae204667ea6dbe05cee13995fa98bc352382a5d34a1e64a9d2caafb98360db90|https://github.com/ekhoes/seckna712-mappe/releases/download/Friuli-VeneziaGiulia-2/Friuli-VeneziaGiulia-edifici.mappa
 regione|Lazio|2|dettaglio
 file|Lazio-1.mappa|627961439|8c50621f3235d4c26c3f4796c31721b7ed4a7024e69c3556efc1efdf7a693e25|https://github.com/ekhoes/seckna712-mappe/releases/download/Lazio-2/Lazio-1.mappa
 file|Lazio-2.mappa|560370054|f9b4f3ceb845a5f5a07ae4ca0cf93fbe09f852559b5008a1fc0d190a586dee0c|https://github.com/ekhoes/seckna712-mappe/releases/download/Lazio-2/Lazio-2.mappa
