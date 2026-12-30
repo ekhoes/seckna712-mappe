@@ -1,4 +1,4 @@
-# la mappa leggera di tutta l'Italia: rilievo fino al livello 12, foto fino al 13. Fuori dai confini: Copernicus DEM e foto Sentinel-2 (ESA WorldCover)
+# la mappa di base di tutta l'Italia, dentro il gioco: rilievo fino al livello 12, foto fino al 14 (7 metri), in due file. Fuori dai confini: Copernicus DEM e foto Sentinel-2 (ESA WorldCover)
 import sys,os,time,glob,numpy as np,multiprocessing as mp,concurrent.futures as cf,rasterio
 from rasterio.warp import reproject,Resampling; from rasterio.transform import from_origin; from PIL import Image
 from comune import *; from pacco import *; import foto,rilievo
@@ -34,6 +34,22 @@ def basso(t):
     i=np.round((X*2*R/2**z-R+np.arange(-1,G+2)*q-ox)/s).astype(int); j=np.round((oy-(R-Y*2*R/2**z-np.arange(-1,G+2)*q))/s).astype(int)
     oi=(i>=0)&(i<F.shape[1]);oj=(j>=0)&(j<F.shape[0]); H=F[j.clip(0,F.shape[0]-1)][:,i.clip(0,F.shape[1]-1)]*(oj[:,None]&oi[None])
     return chiave(RIL,z,X,2**z-1-Y),rilievo.tile(z,X,Y,H.astype('f4'))[0]
+def dodici(t):
+    """un riquadro 12 di foto con i figli 13 e 14. Si parte dal livello 15 di AGEA: i livelli larghi di AGEA sono sfocati. Rende i pezzi e la foto al livello 11"""
+    X,Y=t; M=BA['M']; P=[]; i,j=X*128-X0*256,Y*128-Y0*256; g=foto.su(M[j:j+128,i:i+128],16); veri=set(); q=[(2*X+a,2*Y+b) for a in(0,1) for b in(0,1)]; anni=(2023,2022,2024)
+    ex=BA.get('ex') or BA.setdefault('ex',cf.ThreadPoolExecutor(18))      # uno per processo: i collegamenti restano aperti
+    q=[k for k,m in zip(q,ex.map(lambda k:foto.agea(13,*k,anni),q)) if m is not None]      # dove non c'e' niente (mare, estero) non si chiede altro
+    L=[(4*x+a,4*y+b) for x,y in q for a in range(4) for b in range(4)]
+    for (x,y),m in zip(L,ex.map(lambda k:foto.agea(15,*k,anni),L)):
+        if m is None: continue
+        s=np.s_[(y-8*Y)*256:(y-8*Y+1)*256,(x-8*X)*256:(x-8*X+1)*256]; al=m[...,3:].astype('f4')/255; g[s]=m[...,:3]*al+g[s]*(1-al); veri.add((x,y))
+    for z in(14,13,12):
+        g=foto.meta(g); n=2**(z-12); k=15-z
+        for a in range(n):
+            for b in range(n):
+                x,y=n*X+a,n*Y+b
+                if z==12 or any((u>>k,v>>k)==(x,y) for u,v in veri): P.append((chiave(FOT,z,x,2**z-1-y),foto.web(g[b*256:b*256+256,a*256:a*256+256],{14:62,13:66,12:68}[z])))
+    return t,P,np.clip(foto.meta(g),0,255).astype('u1')
 def main():
     os.environ.update(GDAL_DISABLE_READDIR_ON_OPEN='EMPTY_DIR',CPL_VSIL_CURL_ALLOWED_EXTENSIONS='.tif',GDAL_HTTP_MAX_RETRY='4'); os.makedirs('uscita',exist_ok=True)
     rilievo.fonti(BB); rilievo.bounds(); P=[]
@@ -59,24 +75,14 @@ def main():
         for (x,y),m in ex.map(fuori,[(x,y) for x in range(X0>>3,X1>>3) for y in range(Y0>>3,Y1>>3)]):
             M[((y<<3)-Y0)*256:((y<<3)-Y0)*256+2048,((x<<3)-X0)*256:((x<<3)-X0)*256+2048]=foto.MARE if m is None else m
     print('fuori dai confini',round(time.time()-t0),flush=True)
-    q13=quadri(IT.buffer(.05),13); q12=sorted({(x>>1,y>>1) for x,y in q13}); T=[(2*x+i,2*y+j) for x,y in q12 for i in(0,1) for j in(0,1)]; D={}
-    def un(t):
-        a=foto.agea(13,*t,(2023,2022,2024)); x,y=t; i,j=x*64-X0*256,y*64-Y0*256; sotto=foto.su(M[j:j+64,i:i+64],4)
-        if a is None: return t,sotto,False
-        al=a[...,3:].astype('f4')/255; return t,a[...,:3]*al+sotto*(1-al),True
-    N=[]
-    with cf.ThreadPoolExecutor(20) as ex:
-        for i in range(0,len(T),2000):
-            for (x,y),a,vero in ex.map(un,T[i:i+2000]):
-                if vero: P.append((chiave(FOT,13,x,2**13-1-y),foto.web(a,68)))
-                D[(x,y)]=foto.meta(a).astype('u1'); N.append(((x,y),foto.meta(foto.meta(a)).astype('u1')))
-            pc=int(100*min(len(T),i+2000)/len(T)); print(f'foto {pc}%',round(time.time()-t0),flush=True)
-    for (x,y),a in N: i,j=x*64-X0*256,y*64-Y0*256; M[j:j+64,i:i+64]=a
-    for x,y in q12:
-        m=np.empty((256,256,3),'u1')
-        for i in(0,1):
-            for j in(0,1): m[j*128:j*128+128,i*128:i*128+128]=D[(2*x+i,2*y+j)]
-        P.append((chiave(FOT,12,x,2**12-1-y),foto.web(m,68)))
+    q12=sorted({(x>>1,y>>1) for x,y in quadri(IT.buffer(.05),13)}); BA['M']=M; P14=[]; N=[]; ult=-1
+    if PROVA: q12=PROVA
+    with mp.get_context('fork').Pool(4) as p:
+        for n,(t,o,a) in enumerate(p.imap_unordered(dodici,q12,chunksize=2)):
+            for k,d in o: (P14 if k>>48&255==14 else P).append((k,d))
+            N.append((t,a)); pc=100*(n+1)//len(q12)
+            if pc//5!=ult: ult=pc//5; print(f'foto {pc}%  {"▓"*(pc//5)}{"░"*(20-pc//5)}  {round(time.time()-t0)} s, {sum(len(d) for _,d in P14)>>20} MB',flush=True)
+    for (x,y),a in N: i,j=x*128-X0*256,y*128-Y0*256; M[j:j+128,i:i+128]=a
     Image.fromarray(M[::16,::16]).save('uscita/anteprima.jpg')
     for z in range(11,7,-1):
         if z<11: h,w=M.shape[:2]; M=np.concatenate([foto.meta(M[i:i+4096]) .astype('u1') for i in range(0,h,4096)])
@@ -87,6 +93,7 @@ def main():
         E={}
         for (x,y),v in C.items(): t=E.setdefault((x>>1,y>>1),np.tile(foto.MARE,(512,512,1))); t[(y&1)*256:(y&1)*256+256,(x&1)*256:(x&1)*256+256]=v
         C={k:foto.meta(v) for k,v in E.items()}; P+=[(chiave(FOT,z,x,2**z-1-y),foto.web(v,80)) for (x,y),v in C.items()]
-    P.append((chiave(TXT,0,0,E_INFO),f'Italia|{versione('Italia')}|1|1|base'.encode()))
-    print('uscita/Italia.mappa',scrivi('uscita/Italia.mappa',P),round(time.time()-t0),flush=True)
+    for k,o in((1,P),(2,P14)):
+        o.append((chiave(TXT,0,0,E_INFO),f"Italia|{versione('Italia')}|{k}|2|base".encode())); print(f'Italia-{k}',scrivi(f'uscita/Italia-{k}.mappa',o),round(time.time()-t0),flush=True)
+PROVA=None
 if __name__=='__main__': main()

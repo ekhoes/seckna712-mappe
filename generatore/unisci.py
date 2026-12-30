@@ -11,7 +11,8 @@ def scheda(nome,files):
     open(f'pronti/{nomefile(nome)}.txt','w').write('\n'.join(r)+'\n'); print('\n'.join(r))
 if __name__=='__main__':
     reg,dove=sys.argv[1],sys.argv[2]; n=nomefile(reg); TAG=f'{n}-{versione(reg)}'; os.makedirs('pronti',exist_ok=True); ANCHE='dettaglio'
-    if reg=='Italia': ANCHE='base'; shutil.move(glob.glob(dove+'/**/Italia.mappa',recursive=True)[0],'pronti/Italia.mappa'); scheda(reg,['pronti/Italia.mappa']); sys.exit()
+    if reg=='Italia':
+        ANCHE='base'; F=[shutil.move(f,'pronti/'+os.path.basename(f)) for f in sorted(glob.glob(dove+'/**/Italia-*.mappa',recursive=True))]; assert len(F)==2; scheda(reg,F); sys.exit()
     np_=len(parti(reg)); tot=np_+1; F=[]
     for k in range(1,np_+1):
         f=glob.glob(f'{dove}/**/{n}-{k}.mappa',recursive=True)[0]; o=f'pronti/{n}-{k}.mappa'

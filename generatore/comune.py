@@ -6,7 +6,7 @@ FE={f['properties']['reg_name'].split('/')[0]:shape(f['geometry']).buffer(0) for
 BB=(6.0,35.2,19.2,47.4)                      # la mappa di base
 ANNI={'Lazio':(2023,2022,2024)}              # quale volo guardare per primo
 ORLO=.02
-VERSIONI={'Campania':3}                       # 3: dove AGEA non ha il livello 17 si usa il 16
+VERSIONI={'Campania':3,'Italia':3}            # Italia 3: foto fino al livello 14. Campania 3: dove AGEA non ha il livello 17 si usa il 16
 def versione(r): return VERSIONI.get(r,2)
 FONTI='Foto: AGEA 2022-2024, CC BY 4.0. Rilievo: TINITALY 1.1, INGV, CC BY 4.0. Edifici: OpenStreetMap contributors, Overture Maps Foundation, Microsoft, ODbL.'
 def tx(l,z): return int((l+180)/360*2**z)
