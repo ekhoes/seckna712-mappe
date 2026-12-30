@@ -30,6 +30,17 @@ file|Liguria-1.mappa|823249315|57ac493effa379beaeec5eb0c30907ad2aa8c77d0f8e24877
 file|Liguria-2.mappa|706792574|1ae184784efea5cc120eb872093a9d670af33de113853116795f4f754b365589|https://github.com/ekhoes/seckna712-mappe/releases/download/Liguria-2/Liguria-2.mappa
 file|Liguria-3.mappa|798713197|290c3a05c999d750d6a9c9bac1e4efa263a0c203188311b2d9f416dc89a7fdc2|https://github.com/ekhoes/seckna712-mappe/releases/download/Liguria-2/Liguria-3.mappa
 file|Liguria-edifici.mappa|111414619|8d44300625a0c8d4851c6e4e365b45935b30b75b0cce15382721459e8d97b430|https://github.com/ekhoes/seckna712-mappe/releases/download/Liguria-2/Liguria-edifici.mappa
+regione|Lombardia|2|dettaglio
+file|Lombardia-1.mappa|924643575|7bacc336a6cf2ce28d477b7fd7c2babe0a1e8e4a1987584f25d54ffc9563d192|https://github.com/ekhoes/seckna712-mappe/releases/download/Lombardia-2/Lombardia-1.mappa
+file|Lombardia-2.mappa|679273149|da3ad088c2bcfe93b7fa01508fcb974102d211e017c33d7577b5c4c721d7a494|https://github.com/ekhoes/seckna712-mappe/releases/download/Lombardia-2/Lombardia-2.mappa
+file|Lombardia-3.mappa|579205271|3361457e490ec36bb31a644994d86baefc345c1d54fd86d50134960cbdb94e65|https://github.com/ekhoes/seckna712-mappe/releases/download/Lombardia-2/Lombardia-3.mappa
+file|Lombardia-4.mappa|655916659|33d902944e6d0f75bf722006f53d77e59757f1397bb0e9d72492c0cded5c5123|https://github.com/ekhoes/seckna712-mappe/releases/download/Lombardia-2/Lombardia-4.mappa
+file|Lombardia-5.mappa|805686954|31a3347ef0a1d1a3f076310699f762da868bd9ad400b07b78720f2e938e20bb8|https://github.com/ekhoes/seckna712-mappe/releases/download/Lombardia-2/Lombardia-5.mappa
+file|Lombardia-6.mappa|817414726|5c6822c48284852757c8de43c398fc300352ababe9ae2af7823fa98555ef8f0a|https://github.com/ekhoes/seckna712-mappe/releases/download/Lombardia-2/Lombardia-6.mappa
+file|Lombardia-7.mappa|906914451|e35ff9f110d096b4a6f937d2bbda601f4523d9ba4ba51a094cabc7aaa46a709c|https://github.com/ekhoes/seckna712-mappe/releases/download/Lombardia-2/Lombardia-7.mappa
+file|Lombardia-8.mappa|563651600|07702986085fb6499425dfed75e76bc5aaaa23f945c2702b075862d8ad169f01|https://github.com/ekhoes/seckna712-mappe/releases/download/Lombardia-2/Lombardia-8.mappa
+file|Lombardia-9.mappa|697724253|a33403953aa35f4750168326f763a63e623e298ba608e7f477aa0b03191b0b7f|https://github.com/ekhoes/seckna712-mappe/releases/download/Lombardia-2/Lombardia-9.mappa
+file|Lombardia-edifici.mappa|520709088|f80cd223be01bab9a276c7c95f470fe61f09df65a112c91800435fa5245f445d|https://github.com/ekhoes/seckna712-mappe/releases/download/Lombardia-2/Lombardia-edifici.mappa
 regione|Marche|2|dettaglio
 file|Marche-1.mappa|783276077|2dfb65b5e6cc4e1210c854b567d30879f30c1208683d4acab1e595dbf4c24266|https://github.com/ekhoes/seckna712-mappe/releases/download/Marche-2/Marche-1.mappa
 file|Marche-2.mappa|659128996|c2e064d4ec3c5cc60b030f4934481d2b9a52a80a440af06c5191895c70b3e0c7|https://github.com/ekhoes/seckna712-mappe/releases/download/Marche-2/Marche-2.mappa
