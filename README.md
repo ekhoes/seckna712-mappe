@@ -1,6 +1,6 @@
-# Mappe offline di Seckna 712
+# Mappe offline di Cieli d'Italia
 
-Mappe dell'Italia per il simulatore di volo Seckna 712: rilievo, foto aeree ed edifici, una regione alla volta. Le scarica il gioco dalla mappa (tasto M). I file stanno nelle [Releases](../../releases).
+Mappe dell'Italia per il simulatore di volo Cieli d'Italia: rilievo, foto aeree ed edifici, una regione alla volta. Le scarica il gioco dalla mappa (tasto M). I file stanno nelle [Releases](../../releases).
 
 ## Fonti e licenze
 

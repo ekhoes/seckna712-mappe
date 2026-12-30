@@ -116,7 +116,7 @@ jobs:
       - name: Pubblica
         run: |
           S=$(ls pronti/*.txt); N=$(basename "$S" .txt); V=$(sed -n 's/^regione|[^|]*|\([0-9]*\)|.*/\1/p' "$S"); T="$N-$V"
-          gh release view "$T" >/dev/null 2>&1 || gh release create "$T" --title "$REGIONE, versione $V" --notes "Mappa di $REGIONE per Seckna 712. Fonti e licenze nel README."
+          gh release view "$T" >/dev/null 2>&1 || gh release create "$T" --title "$REGIONE, versione $V" --notes "Mappa di $REGIONE per Cieli d'Italia. Fonti e licenze nel README."
           gh release upload "$T" pronti/*.mappa --clobber
           python generatore/elenco.py "$S"
           git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
