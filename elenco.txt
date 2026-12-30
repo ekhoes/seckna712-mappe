@@ -70,6 +70,13 @@ file|Toscana-7.mappa|652200903|17fd5aeaf0b38d0e4960d02123bfb54adaacdc07edcc3f1b0
 file|Toscana-8.mappa|782638983|7221876572357ff5fd47d95442af126a9526ed13a2c52922418c91d561df44e0|https://github.com/ekhoes/seckna712-mappe/releases/download/Toscana-2/Toscana-8.mappa
 file|Toscana-9.mappa|717498941|c656947b6656c4a7b2fc83a5112fad2b9be4a38641bbeb4e23b87e4ddda4da19|https://github.com/ekhoes/seckna712-mappe/releases/download/Toscana-2/Toscana-9.mappa
 file|Toscana-edifici.mappa|306547270|7169b3834506f93849ec5396455e6f1811c6d9a169b33fd5acc114b45955f752|https://github.com/ekhoes/seckna712-mappe/releases/download/Toscana-2/Toscana-edifici.mappa
+regione|Trentino-Alto Adige|2|dettaglio
+file|Trentino-AltoAdige-1.mappa|896443009|f080cc62766a0318b88482ab71da34dfab49f94264ca29f434af258a38028858|https://github.com/ekhoes/seckna712-mappe/releases/download/Trentino-AltoAdige-2/Trentino-AltoAdige-1.mappa
+file|Trentino-AltoAdige-2.mappa|1334919012|2b619ad84b2badb125a30d524dfd212b60c907aed0f19070955e604f25cc2b99|https://github.com/ekhoes/seckna712-mappe/releases/download/Trentino-AltoAdige-2/Trentino-AltoAdige-2.mappa
+file|Trentino-AltoAdige-3.mappa|742226917|3fffb5c0f55d9140ab75a20106ef150c479c668afecdc01884594c1bc4ddb632|https://github.com/ekhoes/seckna712-mappe/releases/download/Trentino-AltoAdige-2/Trentino-AltoAdige-3.mappa
+file|Trentino-AltoAdige-4.mappa|1255940211|5dbfcc5fe6cb6fa55155d33b439b96b9ea9eac0d180bbab4887e13dc3eba5220|https://github.com/ekhoes/seckna712-mappe/releases/download/Trentino-AltoAdige-2/Trentino-AltoAdige-4.mappa
+file|Trentino-AltoAdige-5.mappa|944928047|56817dc0f4fa0419b11f9270e0c38aa39f8058fe9553b055e890307438f9243a|https://github.com/ekhoes/seckna712-mappe/releases/download/Trentino-AltoAdige-2/Trentino-AltoAdige-5.mappa
+file|Trentino-AltoAdige-edifici.mappa|81480181|22f70f6bd3884b01046ea7d62b2dd0c2fd6d55dcb5a76210af67c3712cbb0bf2|https://github.com/ekhoes/seckna712-mappe/releases/download/Trentino-AltoAdige-2/Trentino-AltoAdige-edifici.mappa
 regione|Umbria|2|dettaglio
 file|Umbria-1.mappa|567431901|535f4db4dd9ea3b6aaadda91cd6c5b8592cc90e82d5d12c347aa304b83b5ce6b|https://github.com/ekhoes/seckna712-mappe/releases/download/Umbria-2/Umbria-1.mappa
 file|Umbria-2.mappa|587530479|85c70802cd1d4ead25f9933c7b2a1790f03abc81a4fbc7382f8e9116fe26e894|https://github.com/ekhoes/seckna712-mappe/releases/download/Umbria-2/Umbria-2.mappa
