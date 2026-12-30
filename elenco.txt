@@ -48,3 +48,7 @@ file|Umbria-2.mappa|587530479|85c70802cd1d4ead25f9933c7b2a1790f03abc81a4fbc7382f
 file|Umbria-3.mappa|793425651|c7f81bfcfa8657ad73f4e8bda12e4ef0bb7908597c9a0b914fb21ee10bd49927|https://github.com/ekhoes/seckna712-mappe/releases/download/Umbria-2/Umbria-3.mappa
 file|Umbria-4.mappa|721450990|5e4ae4148284bd8cf90e34e22659c50995af8da0e2f83866686f5ca92ba1bc42|https://github.com/ekhoes/seckna712-mappe/releases/download/Umbria-2/Umbria-4.mappa
 file|Umbria-edifici.mappa|73602725|863d356fa3e4fc0f4ef18f17e556dfd0227d3ede4860d8f9b51c7ff67d63a9aa|https://github.com/ekhoes/seckna712-mappe/releases/download/Umbria-2/Umbria-edifici.mappa
+regione|Valle d'Aosta|2|dettaglio
+file|ValledAosta-1.mappa|636163290|fdacc46017c9d42b66c7e792babb5d11e6f3d344c82f20054c98e766aae357c7|https://github.com/ekhoes/seckna712-mappe/releases/download/ValledAosta-2/ValledAosta-1.mappa
+file|ValledAosta-2.mappa|616443159|4b528f448007725fbf489603e43d5682a88a6640a269f5be781dd9afd57da66b|https://github.com/ekhoes/seckna712-mappe/releases/download/ValledAosta-2/ValledAosta-2.mappa
+file|ValledAosta-edifici.mappa|15549458|c9ce0c3387bb24121bee8b017eee308e8ab4f2a7aaafc21d848c50813165a200|https://github.com/ekhoes/seckna712-mappe/releases/download/ValledAosta-2/ValledAosta-edifici.mappa
