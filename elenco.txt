@@ -16,6 +16,17 @@ file|Campania-4.mappa|308514014|8926b58ba347a264bc6aceede91480abab0c75c8734143c4
 file|Campania-5.mappa|417530940|085e5ae262627589dc69f1aaec08a67721d9facc9aea0754c05c1672c2981b1b|https://github.com/ekhoes/seckna712-mappe/releases/download/Campania-3/Campania-5.mappa
 file|Campania-6.mappa|231377390|f605f7648a98ca8dee813a66811ae293baa88282b28ba15604a798d4783b9297|https://github.com/ekhoes/seckna712-mappe/releases/download/Campania-3/Campania-6.mappa
 file|Campania-edifici.mappa|272357832|b0d75aa4e34e684e27996e8fd50c498c30b534b2614246ec336fa856aeb5a92b|https://github.com/ekhoes/seckna712-mappe/releases/download/Campania-3/Campania-edifici.mappa
+regione|Emilia-Romagna|2|dettaglio
+file|Emilia-Romagna-1.mappa|832693897|6311921e2c321d5d9fd2c979b44fe8d8c918f9f82d4b71bc77362ecf7a19871f|https://github.com/ekhoes/seckna712-mappe/releases/download/Emilia-Romagna-2/Emilia-Romagna-1.mappa
+file|Emilia-Romagna-2.mappa|515345099|198feac40501a9a9de149c4a8ce16966bc2de3fdd96cc92988c896d51412bcbe|https://github.com/ekhoes/seckna712-mappe/releases/download/Emilia-Romagna-2/Emilia-Romagna-2.mappa
+file|Emilia-Romagna-3.mappa|788114037|c0f415f2a85def41bd53091f43ed80a16ba02af6db5d2440f806e2d4791c3fd7|https://github.com/ekhoes/seckna712-mappe/releases/download/Emilia-Romagna-2/Emilia-Romagna-3.mappa
+file|Emilia-Romagna-4.mappa|880788255|bc36145181afe9d2be3744baeff5f2f313fd03982a09013d790bd651a4e94bbc|https://github.com/ekhoes/seckna712-mappe/releases/download/Emilia-Romagna-2/Emilia-Romagna-4.mappa
+file|Emilia-Romagna-5.mappa|451614470|ef746b100eb1a5c6dc73816435d0b37a176a0e9779262ad9fc2c9e7b82bbead4|https://github.com/ekhoes/seckna712-mappe/releases/download/Emilia-Romagna-2/Emilia-Romagna-5.mappa
+file|Emilia-Romagna-6.mappa|456254429|f719e142390449d8cb0a1288edc8f1ce3a07139f1ed1198bb45e9b5a677cc93a|https://github.com/ekhoes/seckna712-mappe/releases/download/Emilia-Romagna-2/Emilia-Romagna-6.mappa
+file|Emilia-Romagna-7.mappa|804750560|a38370a4f5e65679747e130122a0de5c6c2c524f402ba85e5534f36d386d543e|https://github.com/ekhoes/seckna712-mappe/releases/download/Emilia-Romagna-2/Emilia-Romagna-7.mappa
+file|Emilia-Romagna-8.mappa|815945632|99d89a3e82f377d69372fb8ab96cef87cc49b6375adf5752c841e5aa75440cd3|https://github.com/ekhoes/seckna712-mappe/releases/download/Emilia-Romagna-2/Emilia-Romagna-8.mappa
+file|Emilia-Romagna-9.mappa|370805996|f12ee692ce6eb27bc753c478b70e8d7e6e142d85984943600b82f237d5c23f3d|https://github.com/ekhoes/seckna712-mappe/releases/download/Emilia-Romagna-2/Emilia-Romagna-9.mappa
+file|Emilia-Romagna-edifici.mappa|320986401|9a68efe601ccf8485b7dd47b509c5c9ca866f2c1e022ae96e844d4437536d97d|https://github.com/ekhoes/seckna712-mappe/releases/download/Emilia-Romagna-2/Emilia-Romagna-edifici.mappa
 regione|Friuli-Venezia Giulia|2|dettaglio
 file|Friuli-VeneziaGiulia-1.mappa|929767079|d8b96643fbc72eb3f0dadd2c9829105810ad8755bbdcbcc53a455f4e5c866eb0|https://github.com/ekhoes/seckna712-mappe/releases/download/Friuli-VeneziaGiulia-2/Friuli-VeneziaGiulia-1.mappa
 file|Friuli-VeneziaGiulia-2.mappa|710118177|f43c21c87f536b66f9917be1a7e8fe609ccee28215b56dd38c0fa32a70676ef6|https://github.com/ekhoes/seckna712-mappe/releases/download/Friuli-VeneziaGiulia-2/Friuli-VeneziaGiulia-2.mappa
