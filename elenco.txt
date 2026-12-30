@@ -1,6 +1,7 @@
 SECKNA-MAPPE 1
-regione|Italia|2|base
-file|Italia.mappa|934291351|cb197546a949c99671fbdcec2a4c0d5ad90916ead1e13d99dc229a6fb1c7c091|https://github.com/ekhoes/seckna712-mappe/releases/download/Italia-2/Italia.mappa
+regione|Italia|3|base
+file|Italia-1.mappa|1021102121|f41742ef184e2c6665ffcec1dbd613eade6ea2e1b92a60472ad0ec9de5453d22|https://github.com/ekhoes/seckna712-mappe/releases/download/Italia-3/Italia-1.mappa
+file|Italia-2.mappa|1056081977|f4204bcc4e3148e31855df2433e1cbda70450ad18f1de1541ca2189bebba69c0|https://github.com/ekhoes/seckna712-mappe/releases/download/Italia-3/Italia-2.mappa
 regione|Abruzzo|2|dettaglio
 file|Abruzzo-1.mappa|930264517|476f6cc1261c9c9b7befaa406a16a7c4e0d745c9f4fc3be2781e5a45b24cb18c|https://github.com/ekhoes/seckna712-mappe/releases/download/Abruzzo-2/Abruzzo-1.mappa
 file|Abruzzo-2.mappa|552397806|f1f8dc3aa0fe7f026e9d45874df5d6a2d545ea1f36943b2214d239af1b4920d9|https://github.com/ekhoes/seckna712-mappe/releases/download/Abruzzo-2/Abruzzo-2.mappa
