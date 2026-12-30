@@ -87,3 +87,12 @@ regione|Valle d'Aosta|2|dettaglio
 file|ValledAosta-1.mappa|636163290|fdacc46017c9d42b66c7e792babb5d11e6f3d344c82f20054c98e766aae357c7|https://github.com/ekhoes/seckna712-mappe/releases/download/ValledAosta-2/ValledAosta-1.mappa
 file|ValledAosta-2.mappa|616443159|4b528f448007725fbf489603e43d5682a88a6640a269f5be781dd9afd57da66b|https://github.com/ekhoes/seckna712-mappe/releases/download/ValledAosta-2/ValledAosta-2.mappa
 file|ValledAosta-edifici.mappa|15549458|c9ce0c3387bb24121bee8b017eee308e8ab4f2a7aaafc21d848c50813165a200|https://github.com/ekhoes/seckna712-mappe/releases/download/ValledAosta-2/ValledAosta-edifici.mappa
+regione|Veneto|2|dettaglio
+file|Veneto-1.mappa|801427091|91094250546b7a344b92faf769ecef9c95e49a42661268b8636e2b04f131a684|https://github.com/ekhoes/seckna712-mappe/releases/download/Veneto-2/Veneto-1.mappa
+file|Veneto-2.mappa|876820338|adc732d77b062cf97f8749e072ba6f7d8a973f769b4e222565ed5311cbf60ebf|https://github.com/ekhoes/seckna712-mappe/releases/download/Veneto-2/Veneto-2.mappa
+file|Veneto-3.mappa|697847195|71e016afd1f678301ae6ae493ff542cce8b22110792372f639e2de68b1ceccd8|https://github.com/ekhoes/seckna712-mappe/releases/download/Veneto-2/Veneto-3.mappa
+file|Veneto-4.mappa|450539120|2d31f30835a6e6c94dd7af05096ff5cedf71d2fcf848d95c0b692ee335857c1a|https://github.com/ekhoes/seckna712-mappe/releases/download/Veneto-2/Veneto-4.mappa
+file|Veneto-5.mappa|571337586|76d4933c58f73e0504abcd885d1540525d7c1c1f9e4e3f37c37821df009f4239|https://github.com/ekhoes/seckna712-mappe/releases/download/Veneto-2/Veneto-5.mappa
+file|Veneto-6.mappa|832811811|f6527afec3ea01d337ea88178203a2b5805571650f92b1f5d8031d81da68485b|https://github.com/ekhoes/seckna712-mappe/releases/download/Veneto-2/Veneto-6.mappa
+file|Veneto-7.mappa|820364366|c27d0888db12b5fc7a883a53a0d30013426ab090884de4fbae2074647625080a|https://github.com/ekhoes/seckna712-mappe/releases/download/Veneto-2/Veneto-7.mappa
+file|Veneto-edifici.mappa|491401473|62276aa0ddccae20f7847e9398a741c871f39ea8edd5e6cc6cf88efe43711673|https://github.com/ekhoes/seckna712-mappe/releases/download/Veneto-2/Veneto-edifici.mappa
