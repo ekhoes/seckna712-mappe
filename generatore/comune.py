@@ -5,7 +5,9 @@ QUI=os.path.dirname(os.path.abspath(__file__)); R=6378137*math.pi
 FE={f['properties']['reg_name'].split('/')[0]:shape(f['geometry']).buffer(0) for f in json.load(open(QUI+'/regioni.json'))['features']}
 BB=(6.0,35.2,19.2,47.4)                      # la mappa di base
 ANNI={'Lazio':(2023,2022,2024)}              # quale volo guardare per primo
-VERSIONE=2; ORLO=.02
+ORLO=.02
+VERSIONI={'Campania':3}                       # 3: dove AGEA non ha il livello 17 si usa il 16
+def versione(r): return VERSIONI.get(r,2)
 FONTI='Foto: AGEA 2022-2024, CC BY 4.0. Rilievo: TINITALY 1.1, INGV, CC BY 4.0. Edifici: OpenStreetMap contributors, Overture Maps Foundation, Microsoft, ODbL.'
 def tx(l,z): return int((l+180)/360*2**z)
 def ty(a,z): return int((1-math.asinh(math.tan(math.radians(a)))/math.pi)/2*2**z)

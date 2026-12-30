@@ -87,6 +87,6 @@ def main():
         E={}
         for (x,y),v in C.items(): t=E.setdefault((x>>1,y>>1),np.tile(foto.MARE,(512,512,1))); t[(y&1)*256:(y&1)*256+256,(x&1)*256:(x&1)*256+256]=v
         C={k:foto.meta(v) for k,v in E.items()}; P+=[(chiave(FOT,z,x,2**z-1-y),foto.web(v,80)) for (x,y),v in C.items()]
-    P.append((chiave(TXT,0,0,E_INFO),f'Italia|{VERSIONE}|1|1|base'.encode()))
+    P.append((chiave(TXT,0,0,E_INFO),f'Italia|{versione('Italia')}|1|1|base'.encode()))
     print('uscita/Italia.mappa',scrivi('uscita/Italia.mappa',P),round(time.time()-t0),flush=True)
 if __name__=='__main__': main()

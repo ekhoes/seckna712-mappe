@@ -14,7 +14,7 @@ e=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','elenco.txt')
 if os.path.exists(e) and 'rifai' not in sys.argv[2:]:
     for l in open(e,encoding='utf8'):
         c=l.strip().split('|')
-        if c[0]=='regione' and int(c[2])>=VERSIONE: fatte.add(c[1])
+        if c[0]=='regione' and int(c[2])>=versione(c[1]): fatte.add(c[1])
 salta=[x for x in r if x in fatte]; r=[x for x in r if x not in fatte]
 if salta: print('Gia\' pubblicate, le salto: '+', '.join(salta),file=sys.stderr)
 if not r: sys.exit('Tutte le regioni chieste sono gia\' pubblicate.')

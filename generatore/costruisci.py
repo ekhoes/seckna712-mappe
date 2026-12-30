@@ -23,7 +23,7 @@ def main(reg,k,prova=False):
             al=m[...,3:].astype('f4')/255; a=m[...,:3]*al+foto.MARE*(1-al); i,j=(x&1)*128,(y&1)*128; return foto.su(a[j:j+128,i:i+128],2)
         K=sorted(per); attesa=[]; ult=-1
         for i in range(0,len(K),24):          # a gruppi, cosi' la memoria resta bassa
-            g=K[i:i+24]; L=[(k_,t) for k_ in g for t in per[k_]]; R=list(ex.map(lambda a:foto.agea(17,*a[1],anni),L)); D={k_:{} for k_ in g}
+            g=K[i:i+24]; L=[(k_,t) for k_ in g for t in per[k_]]; R=list(ex.map(lambda a:foto.diciassette(*a[1],anni),L)); D={k_:{} for k_ in g}
             for (k_,t),m in zip(L,R): D[k_][t]=m
             attesa.append((g,pool.map_async(foto.madre,[(*k_,D[k_],fondo(*k_)) for k_ in g],chunksize=1))); fatto[0]+=len(L)
             while attesa and (len(attesa)>3 or i+24>=len(K)):
