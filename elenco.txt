@@ -14,6 +14,14 @@ file|Basilicata-2.mappa|198152059|a954a01045ce20724d782740e134a9550f864f8a8c2dc5
 file|Basilicata-3.mappa|266154016|530db8c631aa01524489b70a38572df328a27a739b74e7f8ef04ca69ccd15bc3|https://github.com/ekhoes/seckna712-mappe/releases/download/Basilicata-2/Basilicata-3.mappa
 file|Basilicata-4.mappa|203787774|1616c13723cfd984642fb331b8934028096077000dacb1bbbc2a8bf61f1877bf|https://github.com/ekhoes/seckna712-mappe/releases/download/Basilicata-2/Basilicata-4.mappa
 file|Basilicata-edifici.mappa|60862704|aa537a682f59027e7b595a0fec6ee7a18f0aff9a234475023adbe879712b22af|https://github.com/ekhoes/seckna712-mappe/releases/download/Basilicata-2/Basilicata-edifici.mappa
+regione|Calabria|2|dettaglio
+file|Calabria-1.mappa|478981021|dab6312f9e71738e5769204921d5ea60875ddf00119d2f99ebac882ef623dc37|https://github.com/ekhoes/seckna712-mappe/releases/download/Calabria-2/Calabria-1.mappa
+file|Calabria-2.mappa|795686524|6683d152044274863381dbe5c8585a8572fe5da9d899ed26e1e2f10925565eba|https://github.com/ekhoes/seckna712-mappe/releases/download/Calabria-2/Calabria-2.mappa
+file|Calabria-3.mappa|656146416|05b0f0b8973e8374aced8c03117efb144b4c119d316f63c1816ddf2fa940be73|https://github.com/ekhoes/seckna712-mappe/releases/download/Calabria-2/Calabria-3.mappa
+file|Calabria-4.mappa|680668696|e3e0f68860dcef45632649225f83e833286ddb842ee08bb5d4839aa529accd4a|https://github.com/ekhoes/seckna712-mappe/releases/download/Calabria-2/Calabria-4.mappa
+file|Calabria-5.mappa|1000775289|2d6f4f9e5a39112995b8b084e22eeda9bbeec7a3fe9156433d03db53f20dea2a|https://github.com/ekhoes/seckna712-mappe/releases/download/Calabria-2/Calabria-5.mappa
+file|Calabria-6.mappa|569024982|515706b4fac96139aea1c9aadfdf98cb258bda7beecef2b92ea5f33fe83b04d0|https://github.com/ekhoes/seckna712-mappe/releases/download/Calabria-2/Calabria-6.mappa
+file|Calabria-edifici.mappa|137937694|b057d59bbfb59c85b8732170832ca02b4a493350869ff55ba47a77aee8673b8d|https://github.com/ekhoes/seckna712-mappe/releases/download/Calabria-2/Calabria-edifici.mappa
 regione|Campania|3|dettaglio
 file|Campania-1.mappa|458703401|90863d34e7ae540cdaf2720beba4b80ff073492d3bab06189e798bc93c7b5499|https://github.com/ekhoes/seckna712-mappe/releases/download/Campania-3/Campania-1.mappa
 file|Campania-2.mappa|491362619|d2f225fc9ead940b49142213153d94e1aebb4962bbdf6c083ac6d9d6f2cba80a|https://github.com/ekhoes/seckna712-mappe/releases/download/Campania-3/Campania-2.mappa
