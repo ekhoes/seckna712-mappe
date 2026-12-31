@@ -80,6 +80,16 @@ file|Piemonte-8.mappa|1042825244|4e8ef11ea478f3d735632673cd5c4f3c08de7b9b911e613
 file|Piemonte-9.mappa|721868189|13d81edac620f014e9765248bff7fa9a3ca007f251cbdbe0aebb7317b0520d28|https://github.com/ekhoes/seckna712-mappe/releases/download/Piemonte-2/Piemonte-9.mappa
 file|Piemonte-10.mappa|821040813|cd33055a946aab318d0b4315010358ddbfd15f782a42f40c3f6a35b94ac90de0|https://github.com/ekhoes/seckna712-mappe/releases/download/Piemonte-2/Piemonte-10.mappa
 file|Piemonte-edifici.mappa|357078707|da69a34dc1895df984e5700687857671c21c644ca9f524a273ac07031e5aa42a|https://github.com/ekhoes/seckna712-mappe/releases/download/Piemonte-2/Piemonte-edifici.mappa
+regione|Puglia|2|dettaglio
+file|Puglia-1.mappa|385205118|efcd4b294318caee0a1c1028273143bc5fe0b753d5fa0bef0dc74a3442abf0ad|https://github.com/ekhoes/seckna712-mappe/releases/download/Puglia-2/Puglia-1.mappa
+file|Puglia-2.mappa|533166759|02478bc541125645d4ce056010177be7d8249a0d806b38cd31e13cebde6c4a3d|https://github.com/ekhoes/seckna712-mappe/releases/download/Puglia-2/Puglia-2.mappa
+file|Puglia-3.mappa|471356715|703bf3f0ecbd76d290abc9fabe1ffb0227816b2aa0d4e7570531e1c453f673e0|https://github.com/ekhoes/seckna712-mappe/releases/download/Puglia-2/Puglia-3.mappa
+file|Puglia-4.mappa|621367718|b2b4df40f8fb8ef8f1608f2eda2ba8d09f087e0c8c2a50a4758ef2a5b5dab83c|https://github.com/ekhoes/seckna712-mappe/releases/download/Puglia-2/Puglia-4.mappa
+file|Puglia-5.mappa|686469157|17856364a668a304e1815059f0c7846464d6f99ed04aa7f8390bb0e6950d710f|https://github.com/ekhoes/seckna712-mappe/releases/download/Puglia-2/Puglia-5.mappa
+file|Puglia-6.mappa|827153948|e3e9573647229e0bcf7b30e82d6cc76ed5ad9e3dedafe69fb093068428ca8674|https://github.com/ekhoes/seckna712-mappe/releases/download/Puglia-2/Puglia-6.mappa
+file|Puglia-7.mappa|745398018|5f135866b2dec014cbc128b8380a21ac0ce58aa7be8d0a681d85be6ef341757f|https://github.com/ekhoes/seckna712-mappe/releases/download/Puglia-2/Puglia-7.mappa
+file|Puglia-8.mappa|592751151|4a4a4dea4a00e00dbf875621ee11c4570d2db341f588d40984e9f2eca7b5c9cf|https://github.com/ekhoes/seckna712-mappe/releases/download/Puglia-2/Puglia-8.mappa
+file|Puglia-edifici.mappa|344939509|4ecc9178dea41e3ef102ebca1bc8aa74565768c4741506bfccece8cbbd9d300b|https://github.com/ekhoes/seckna712-mappe/releases/download/Puglia-2/Puglia-edifici.mappa
 regione|Toscana|2|dettaglio
 file|Toscana-1.mappa|933217563|33c4945ce401008f826c83293ba8fa965da3e591ff5a49e321b1965c1eef2ee1|https://github.com/ekhoes/seckna712-mappe/releases/download/Toscana-2/Toscana-1.mappa
 file|Toscana-2.mappa|672729384|285c720f056ae8a3c35150857d608aba956cf672a5e06bbb408bdb57404cda56|https://github.com/ekhoes/seckna712-mappe/releases/download/Toscana-2/Toscana-2.mappa
