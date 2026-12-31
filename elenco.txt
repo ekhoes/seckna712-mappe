@@ -8,6 +8,12 @@ file|Abruzzo-2.mappa|552397806|f1f8dc3aa0fe7f026e9d45874df5d6a2d545ea1f36943b221
 file|Abruzzo-3.mappa|690185312|87aa4a1762abc7acb189df9e6bde833cca63b0bf21172955a4f3dd085527b347|https://github.com/ekhoes/seckna712-mappe/releases/download/Abruzzo-2/Abruzzo-3.mappa
 file|Abruzzo-4.mappa|614791257|b5471d292b893f0307e249524d96038471ba37947c161906faf1fb4dcde21e1d|https://github.com/ekhoes/seckna712-mappe/releases/download/Abruzzo-2/Abruzzo-4.mappa
 file|Abruzzo-edifici.mappa|105397037|dacd418d1eb5260ce65e49cefd3457c755f8e8210daf1fe80ef33a0dfc13c736|https://github.com/ekhoes/seckna712-mappe/releases/download/Abruzzo-2/Abruzzo-edifici.mappa
+regione|Basilicata|2|dettaglio
+file|Basilicata-1.mappa|168228382|e10aa82a1a8723cc1abf932304d9c5dffdabd7a8d4c89f8830c26c331520896e|https://github.com/ekhoes/seckna712-mappe/releases/download/Basilicata-2/Basilicata-1.mappa
+file|Basilicata-2.mappa|198152059|a954a01045ce20724d782740e134a9550f864f8a8c2dc5e1a580ef45a9567f02|https://github.com/ekhoes/seckna712-mappe/releases/download/Basilicata-2/Basilicata-2.mappa
+file|Basilicata-3.mappa|266154016|530db8c631aa01524489b70a38572df328a27a739b74e7f8ef04ca69ccd15bc3|https://github.com/ekhoes/seckna712-mappe/releases/download/Basilicata-2/Basilicata-3.mappa
+file|Basilicata-4.mappa|203787774|1616c13723cfd984642fb331b8934028096077000dacb1bbbc2a8bf61f1877bf|https://github.com/ekhoes/seckna712-mappe/releases/download/Basilicata-2/Basilicata-4.mappa
+file|Basilicata-edifici.mappa|60862704|aa537a682f59027e7b595a0fec6ee7a18f0aff9a234475023adbe879712b22af|https://github.com/ekhoes/seckna712-mappe/releases/download/Basilicata-2/Basilicata-edifici.mappa
 regione|Campania|3|dettaglio
 file|Campania-1.mappa|458703401|90863d34e7ae540cdaf2720beba4b80ff073492d3bab06189e798bc93c7b5499|https://github.com/ekhoes/seckna712-mappe/releases/download/Campania-3/Campania-1.mappa
 file|Campania-2.mappa|491362619|d2f225fc9ead940b49142213153d94e1aebb4962bbdf6c083ac6d9d6f2cba80a|https://github.com/ekhoes/seckna712-mappe/releases/download/Campania-3/Campania-2.mappa
