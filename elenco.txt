@@ -64,6 +64,10 @@ file|Marche-2.mappa|659128996|c2e064d4ec3c5cc60b030f4934481d2b9a52a80a440af06c51
 file|Marche-3.mappa|827226076|e71b53ab339a2538786e48f773879c7edba975bcfed20daf8a74c0d2a931e35a|https://github.com/ekhoes/seckna712-mappe/releases/download/Marche-2/Marche-3.mappa
 file|Marche-4.mappa|515995057|3b2c242762827f0438b787a67c09f73ae8cbfcdf8378509ccdb7a7cc2465178d|https://github.com/ekhoes/seckna712-mappe/releases/download/Marche-2/Marche-4.mappa
 file|Marche-edifici.mappa|107481962|3d1c37643cfadff9fee27a931d5d752e227333a243c7675557fe79941f29a28c|https://github.com/ekhoes/seckna712-mappe/releases/download/Marche-2/Marche-edifici.mappa
+regione|Molise|2|dettaglio
+file|Molise-1.mappa|585380243|fa13233b299876a20b93982bd33f249bac980e38c6b41fd8a1684251073ead72|https://github.com/ekhoes/seckna712-mappe/releases/download/Molise-2/Molise-1.mappa
+file|Molise-2.mappa|420213989|432d8f205b46d8eb7a17eb62b0d875fdd1fff16117699205de9873694176681d|https://github.com/ekhoes/seckna712-mappe/releases/download/Molise-2/Molise-2.mappa
+file|Molise-edifici.mappa|31679356|b80da7efcfbc905e80ae86c760f0d9231e30349cc9788f7b4434ffcdedf10892|https://github.com/ekhoes/seckna712-mappe/releases/download/Molise-2/Molise-edifici.mappa
 regione|Piemonte|2|dettaglio
 file|Piemonte-1.mappa|782352131|82f89f7d102c923f18eb617b104c6d5aa9db150f5c07c473c786eb3885b89f37|https://github.com/ekhoes/seckna712-mappe/releases/download/Piemonte-2/Piemonte-1.mappa
 file|Piemonte-2.mappa|834525916|e8c696c030402b8ebf17272107d7af8efca2afd26ba1ab43582cfe98ec2e1d29|https://github.com/ekhoes/seckna712-mappe/releases/download/Piemonte-2/Piemonte-2.mappa
